@@ -27,7 +27,7 @@ window.CATS = [
 
 window.APPS = [
   {
-    id: "etf-dividend-note", cat: "invest", status: "soon", play: "com.jy.etfshare",
+    id: "etf-dividend-note", cat: "invest", status: "live", play: "com.jy.etfshare",
     icon: "icons/etf-dividend-note.jpg",
     name: ["ETF 배당노트", "ETF Dividend Note"],
     short: ["내 ETF 배당과 시세를 한눈에", "Your ETF dividends at a glance"],
@@ -49,6 +49,14 @@ window.APPS = [
     short: ["여행 기록을 영상으로 남기는 여행 일기장", "A travel journal that becomes a video"],
     desc: ["사진, 쓴 돈, 먹은 곳, 시간, 지나온 길까지 여행의 모든 순간을 한 곳에 모으고, 여행이 끝나면 그 기록을 자막과 움직임이 들어간 한 편의 영상으로 만들어 주는 여행 일기장입니다.\n· 사진을 고르면 찍은 시간과 장소가 자동으로 채워지고, 동영상 클립도 함께 넣을 수 있어요\n· 현지 통화로 적으면 원화로 자동 환산되는 여행 가계부, 동행자와 N빵 정산, 엑셀(CSV) 내보내기\n· 영수증을 찍으면 합계·가게 이름·날짜·품목을 읽어 가계부에 입력 (인터넷 없이 휴대폰 안에서 처리)\n· 환율 비교, 메뉴판·간판 사진 번역, 돌림판·사다리 타기\n· 다녀간 곳이 지도 위에 번호로, 지나온 길은 금빛 선으로 표시되는 이동 경로 지도\n· 오프닝부터 엔딩까지 만들어 주는 여행 영상: 세 가지 분위기, 세로·가로·정사각 비율, 배경음악 선택, 자막 번역\n회원가입 없이 모든 기록이 휴대폰 안에만 저장되고, 10개 언어를 지원합니다.", "Voyage gathers every moment of a trip — photos, spending, places you ate, times and the path you took — and turns it into a captioned, cinematic video when the trip ends.\n· Pick a photo and its time and place fill in automatically; add video clips too\n· A travel budget that converts local currency to won, splits bills with friends and exports to CSV\n· Scan a receipt to read the total, shop, date and items on your phone, no internet needed\n· Exchange-rate comparison, menu and sign translation from a photo, plus a roulette and ladder game\n· A route map with numbered stops and your path drawn in gold\n· A trip video from opening to ending: three styles, three aspect ratios, music of your choice and translated captions\nNo account needed; everything stays on your phone, in 10 languages."],
     tags: ["여행 기록", "가계부", "여행 영상"]
+  },
+  {
+    id: "visa-calc", cat: "travel", status: "live", play: "kr.younglae.visacalc",
+    mono: "VC",
+    name: ["비자 계산기", "Visa Calculator"],
+    short: ["쉥겐 90/180일 체류를 한눈에", "Check your Schengen 90/180-day stay at a glance"],
+    desc: ["해외 체류 일수를 입력하면 쉥겐 90/180일 규칙에 따라 남은 체류 가능 일수를 계산해 주는 앱입니다.\n· 쉥겐 90/180일 규칙으로 남은 체류 가능 일수 계산\n· 입국·출국 날짜 기록으로 언제 다시 나갈 수 있는지 확인\n· 비자 조회 기능 제공\n계산 결과는 참고용이며 실제 입국 허가는 출입국 기관이 정합니다.", "Enter your trip dates and the app calculates how many days you can still stay under the Schengen 90/180-day rule.\n· Remaining allowed days under the Schengen 90/180-day rule\n· Record entry and exit dates to see when you can go back\n· Visa lookup\nResults are for reference only; entry is decided by the immigration authorities."],
+    tags: ["쉥겐", "체류 일수", "비자"]
   },
   {
     id: "world-conquest", cat: "game", status: "soon", play: "",
