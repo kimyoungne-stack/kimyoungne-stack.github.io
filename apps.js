@@ -114,4 +114,12 @@ window.APPS = [
     desc: ["3D 캐릭터가 동작을 직접 보여 주는 하루 10분 홈트레이닝 앱입니다.\n· 동작마다 3D 코치가 자세를 움직여 보여 주고, 힘이 들어가는 근육을 빛으로 표시해 줍니다\n· 세트·휴식 타이머로 따라 하기만 하면 되는 운동 진행\n· 운동 기록 남기기\n· 8개 언어 지원\n출시를 준비 중입니다.", "Ten minutes a day with a 3D coach who shows you every move.\n· For each exercise the 3D coach demonstrates the pose and highlights the muscles doing the work\n· Set and rest timers, so you just follow along\n· A workout log\n· Available in 8 languages\nComing soon."],
     tags: ["홈트", "운동 기록", "3D 코치"]
   },
+  {
+    id: "jokbo", cat: "life", status: "live", play: "kr.younglae.jokbo",
+    mono: "족보",
+    name: ["우리 족보", "Our Family Tree"],
+    short: ["가족·지인을 적으면 서로 이어지는 족보", "Record family and friends, and your trees connect"],
+    desc: ["가족과 지인을 적으면 서로 겹치는 사람이 이어져 각자의 족보가 완성되는 앱입니다.\n· 전통 족보 모양의 가계도와 확대·이동이 되는 전체 지도\n· 성씨·본관·항렬, 촌수와 호칭 자동 계산\n· 친구·동네·동창·직장·군대·모임으로 지인 지도를 그리고 겹치는 사람 찾기\n· 두 사람이 어떻게 이어지는지 관계 경로 보기\n· 생일·제사 알림(음력 지원)과 결혼·부고·돌잔치 소식 알리기\n· 족보 완성도와 배지\n이름과 태어난 해만으로 시작하고, 복구 코드로 계정을 되찾을 수 있어요.", "Write down your family and the people you know; anyone you share is linked, and everyone’s family tree fills in.\n· A traditional-style family tree on a map you can zoom and pan\n· Surname, clan origin, generation name, kinship degree and titles worked out for you\n· Map friends, neighbours, classmates, coworkers, army mates and groups, and find the people you have in common\n· See the path that connects any two people\n· Birthday and memorial-day reminders (lunar calendar supported), plus wedding, funeral and first-birthday news\n· A completeness score with badges\nStart with just a name and birth year, and get your account back with a recovery code."],
+    tags: ["족보", "촌수·호칭", "지인 지도"]
+  },
 ];
