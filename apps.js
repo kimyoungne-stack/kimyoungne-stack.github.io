@@ -52,7 +52,7 @@ window.APPS = [
   },
   {
     id: "visa-calc", cat: "travel", status: "live", play: "kr.younglae.visacalc",
-    mono: "VC",
+    icon: "icons/visa-calc.png",
     name: ["비자 계산기", "Visa Calculator"],
     short: ["솅겐 90/180일·나라별 체류일·무비자 조회를 한 번에", "Schengen 90/180, stay limits and visa-free checks in one"],
     desc: ["해외여행 전에 ‘앞으로 며칠 더 머물 수 있지?’를 바로 확인하는 여행 필수 앱입니다.\n· 솅겐 90/180일 계산: 입국·출국 기록을 여러 번 넣으면 180일 안에 쓴 날과 남은 날, 앞으로의 체류 가능일 그래프, 입국 예정일 미리 계산\n· 나라별 체류 규칙: 일본·태국·베트남·미국 등 나라별 규칙 적용, 규칙 직접 고치기\n· 비자 조회: 내 여권과 가는 나라로 무비자 여부, 최대 체류 기간, ESTA·ETA 같은 전자여행허가 필요 여부 확인\n· 여행 도구: 체류 일수·체류 종료일 계산, 귀국일 기준 여권 유효기간 확인\n회원가입 없이 기록은 휴대폰 안에만 저장되고, 18개 언어를 지원합니다. 비자 정보는 참고용이니 출발 전 외교부 해외안전여행과 대사관에서 꼭 확인하세요.", "Check right away how many more days you can stay before you travel.\n· Schengen 90/180 calculator: add multiple entries and exits to see days used and left in any 180-day window, a forecast graph and a what-if for a planned entry date\n· Country stay rules for Japan, Thailand, Vietnam, the US and more, which you can edit\n· Visa lookup by passport and destination: visa-free status, maximum stay and whether you need an ESTA, ETA or similar travel authorisation\n· Travel tools: stay-length and end-date calculators and a passport-validity check against your return date\nNo account needed; your records stay on your phone, in 18 languages. Visa information is for reference only, so check official government advice and the embassy before you go."],
@@ -116,7 +116,7 @@ window.APPS = [
   },
   {
     id: "jokbo", cat: "life", status: "live", play: "kr.younglae.jokbo",
-    mono: "족보",
+    icon: "icons/jokbo.png",
     name: ["우리 족보", "Our Family Tree"],
     short: ["가족·지인을 적으면 서로 이어지는 족보", "Record family and friends, and your trees connect"],
     desc: ["가족과 지인을 적으면 서로 겹치는 사람이 이어져 각자의 족보가 완성되는 앱입니다.\n· 전통 족보 모양의 가계도와 확대·이동이 되는 전체 지도\n· 성씨·본관·항렬, 촌수와 호칭 자동 계산\n· 친구·동네·동창·직장·군대·모임으로 지인 지도를 그리고 겹치는 사람 찾기\n· 두 사람이 어떻게 이어지는지 관계 경로 보기\n· 생일·제사 알림(음력 지원)과 결혼·부고·돌잔치 소식 알리기\n· 족보 완성도와 배지\n이름과 태어난 해만으로 시작하고, 복구 코드로 계정을 되찾을 수 있어요.", "Write down your family and the people you know; anyone you share is linked, and everyone’s family tree fills in.\n· A traditional-style family tree on a map you can zoom and pan\n· Surname, clan origin, generation name, kinship degree and titles worked out for you\n· Map friends, neighbours, classmates, coworkers, army mates and groups, and find the people you have in common\n· See the path that connects any two people\n· Birthday and memorial-day reminders (lunar calendar supported), plus wedding, funeral and first-birthday news\n· A completeness score with badges\nStart with just a name and birth year, and get your account back with a recovery code."],
