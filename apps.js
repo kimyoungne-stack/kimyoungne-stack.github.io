@@ -54,9 +54,9 @@ window.APPS = [
     id: "visa-calc", cat: "travel", status: "live", play: "kr.younglae.visacalc",
     mono: "VC",
     name: ["비자 계산기", "Visa Calculator"],
-    short: ["쉥겐 90/180일 체류를 한눈에", "Check your Schengen 90/180-day stay at a glance"],
-    desc: ["해외 체류 일수를 입력하면 쉥겐 90/180일 규칙에 따라 남은 체류 가능 일수를 계산해 주는 앱입니다.\n· 쉥겐 90/180일 규칙으로 남은 체류 가능 일수 계산\n· 입국·출국 날짜 기록으로 언제 다시 나갈 수 있는지 확인\n· 비자 조회 기능 제공\n계산 결과는 참고용이며 실제 입국 허가는 출입국 기관이 정합니다.", "Enter your trip dates and the app calculates how many days you can still stay under the Schengen 90/180-day rule.\n· Remaining allowed days under the Schengen 90/180-day rule\n· Record entry and exit dates to see when you can go back\n· Visa lookup\nResults are for reference only; entry is decided by the immigration authorities."],
-    tags: ["쉥겐", "체류 일수", "비자"]
+    short: ["솅겐 90/180일·나라별 체류일·무비자 조회를 한 번에", "Schengen 90/180, stay limits and visa-free checks in one"],
+    desc: ["해외여행 전에 ‘앞으로 며칠 더 머물 수 있지?’를 바로 확인하는 여행 필수 앱입니다.\n· 솅겐 90/180일 계산: 입국·출국 기록을 여러 번 넣으면 180일 안에 쓴 날과 남은 날, 앞으로의 체류 가능일 그래프, 입국 예정일 미리 계산\n· 나라별 체류 규칙: 일본·태국·베트남·미국 등 나라별 규칙 적용, 규칙 직접 고치기\n· 비자 조회: 내 여권과 가는 나라로 무비자 여부, 최대 체류 기간, ESTA·ETA 같은 전자여행허가 필요 여부 확인\n· 여행 도구: 체류 일수·체류 종료일 계산, 귀국일 기준 여권 유효기간 확인\n회원가입 없이 기록은 휴대폰 안에만 저장되고, 18개 언어를 지원합니다. 비자 정보는 참고용이니 출발 전 외교부 해외안전여행과 대사관에서 꼭 확인하세요.", "Check right away how many more days you can stay before you travel.\n· Schengen 90/180 calculator: add multiple entries and exits to see days used and left in any 180-day window, a forecast graph and a what-if for a planned entry date\n· Country stay rules for Japan, Thailand, Vietnam, the US and more, which you can edit\n· Visa lookup by passport and destination: visa-free status, maximum stay and whether you need an ESTA, ETA or similar travel authorisation\n· Travel tools: stay-length and end-date calculators and a passport-validity check against your return date\nNo account needed; your records stay on your phone, in 18 languages. Visa information is for reference only, so check official government advice and the embassy before you go."],
+    tags: ["솅겐 90/180", "체류 일수", "무비자 조회"]
   },
   {
     id: "world-conquest", cat: "game", status: "soon", play: "",
