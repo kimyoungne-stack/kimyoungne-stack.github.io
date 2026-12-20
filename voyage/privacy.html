@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>여정 · VOYAGE — 개인정보처리방침 / Privacy Policy</title>
+<title>여정 · VOYAGE — 개인정보처리방침 / Privacy Policy / 10 languages</title>
 <style>
   body { margin: 0; background: #0d0c0a; color: #ece5d8; font: 15px/1.75 system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
   main { max-width: 720px; margin: 0 auto; padding: 48px 22px 80px; }
@@ -43,13 +43,15 @@
   <h2>4. 외부로 나가는 정보</h2>
   <ul>
     <li><b>지도</b>: 지도 그림을 OpenFreeMap 서버에서 받아옵니다. 이때 보이는 지도 영역 정보와 IP 주소 등 일반적인 접속 정보가 전달될 수 있습니다.</li>
+    <li><b>장소 이름 찾기</b>: 기록에 위치를 넣으면, 그 좌표로 장소 이름을 찾기 위해 OpenStreetMap Nominatim 서버(nominatim.openstreetmap.org)에 좌표를 보냅니다. 설정에서 끌 수 있으며, 끄면 보내지 않습니다.</li>
+    <li><b>영상 속 도로 경로</b>: 여행 영상을 만들 때 기록 장소 사이의 도로를 찾기 위해 공개 길찾기 서버(router.project-osrm.org, routing.openstreetmap.de)에 해당 구간의 좌표를 보냅니다. 영상을 만들 때에만 보내며, 설정에서 끌 수 있습니다. 개발자는 이 좌표를 받지 않습니다.</li>
     <li><b>환율</b>: ExchangeRate-API(open.er-api.com)에서 환율을 받아옵니다. 통화 코드 외의 개인 정보는 보내지 않습니다.</li>
     <li><b>광고</b>: Google AdMob 광고를 보여 줍니다. AdMob 은 광고 제공·측정을 위해 기기의 광고 ID, IP 주소, 기기 정보 등을 수집할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/technologies/ads">Google 광고 정책</a>과 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 참고하세요. 휴대폰 설정 &gt; Google &gt; 광고 에서 광고 ID 를 재설정하거나 삭제할 수 있습니다.</li>
   </ul>
 
   <h2>5. 권한</h2>
   <ul>
-    <li>위치(포그라운드 서비스 포함): 기록에 위치를 넣고, 사용자가 '자동 경로 기록'을 켰을 때 앱을 닫아도 이동 경로를 그리기 위해. 위치는 휴대폰 밖으로 보내지 않습니다</li>
+    <li>위치(포그라운드 서비스 포함): 기록에 위치를 넣고, 사용자가 '자동 경로 기록'을 켰을 때 앱을 닫아도 이동 경로를 그리기 위해. 위치는 개발자에게 보내지 않으며, 위 4항의 장소 이름 찾기·영상 도로 경로 기능을 쓸 때에만 해당 좌표가 위 서버로 전달됩니다</li>
     <li>알림: 경로 기록 중임을 알려 주는 알림을 띄우기 위해</li>
     <li>사진·동영상: 기록에 사진·영상을 넣고, 촬영 위치를 읽기 위해</li>
     <li>인터넷: 지도, 환율, 광고, 번역 언어 파일</li>
@@ -68,17 +70,177 @@
   <h1>Privacy Policy</h1>
   <p class="muted">Effective: November 11, 2026 · App: Voyage (com.youngne.travellog)</p>
   <h2>Summary</h2>
-  <p>Voyage has no server. Your trips, photos, videos, expenses and locations are stored <b>only on your phone</b> and are never sent to the developer. There is no account or login.</p>
+  <p>Voyage has no server. Your trips, photos, videos, expenses and locations are stored <b>only on your phone</b> and are never sent to the developer (the only exceptions are the coordinate lookups described under Third parties, which you can turn off). There is no account or login.</p>
   <h2>Stored on your device only</h2>
   <p>Trip entries (places, dates, notes, amounts, ratings, companion names), photos and videos including their capture time and location metadata, locations you add and — only while you turn on Auto route tracking — your route, recorded in the background with a persistent notification, receipt photos and recognized text. Deleting the app deletes this data. Backup files leave your phone only when you create and share them yourself.</p>
   <h2>Processed on-device</h2>
   <p>Receipt/menu text recognition, translation and language identification use Google ML Kit on your device; language packs are downloaded from Google once. Trip videos are rendered on your device.</p>
   <h2>Third parties</h2>
-  <p>Map tiles from OpenFreeMap (map area and standard connection data such as IP address). Exchange rates from ExchangeRate-API (currency codes only). Ads by Google AdMob, which may collect the advertising ID, IP address and device information — see <a href="https://policies.google.com/technologies/ads">Google's ad policies</a>. You can reset or delete your advertising ID in your phone's Google settings.</p>
+  <p>Map tiles from OpenFreeMap (map area and standard connection data such as IP address). Place names: when you add a location to an entry, its coordinates are sent to OpenStreetMap Nominatim to look up the place name (can be turned off in Settings). Road routes in trip videos: when a video is made, the coordinates of route segments are sent to public routing servers (router.project-osrm.org, routing.openstreetmap.de) to follow roads (can be turned off in Settings). Neither is sent to the developer. Exchange rates from ExchangeRate-API (currency codes only). Ads by Google AdMob, which may collect the advertising ID, IP address and device information — see <a href="https://policies.google.com/technologies/ads">Google's ad policies</a>. You can reset or delete your advertising ID in your phone's Google settings.</p>
   <h2>Children</h2>
   <p>This app is not directed to children under 13.</p>
   <h2>Contact</h2>
   <p><a href="mailto:kimyoungne@gmail.com">kimyoungne@gmail.com</a></p>
+
+  <hr>
+
+  <section lang="ja">
+  <div class="mark">VOYAGE</div>
+  <h1>プライバシーポリシー</h1>
+  <p class="muted">施行日：2026年11月11日 · アプリ：Voyage (com.youngne.travellog)</p>
+  <h2>概要</h2>
+  <p>Voyage にはサーバーがありません。旅行の記録・写真・動画・支出・位置情報は<b>お使いのスマートフォン内にのみ</b>保存され、開発者には送信されません（下記「第三者サービス」の座標問い合わせのみ例外で、設定でオフにできます）。アカウントやログインはありません。</p>
+  <h2>端末内にのみ保存</h2>
+  <p>記録（場所・日付・メモ・金額・評価・同行者名）、撮影日時や位置情報を含む写真・動画、追加した位置、「自動ルート記録」をオンにした間のみバックグラウンドで記録される移動経路（常時通知を表示）、レシート写真と認識テキスト。アプリを削除するとこれらのデータも削除されます。バックアップファイルは、ご自身で作成・共有したときだけ端末の外に出ます。</p>
+  <h2>端末内で処理</h2>
+  <p>レシート／メニューの文字認識、翻訳、言語判定は端末上の Google ML Kit を使用します（言語パックは初回に Google からダウンロード）。旅行動画も端末内で作成されます。</p>
+  <h2>第三者サービス</h2>
+  <p>地図タイル：OpenFreeMap（表示範囲とIPアドレスなどの一般的な接続情報）。場所名：記録に位置を入れると、場所名を調べるため座標が OpenStreetMap Nominatim に送信されます（設定でオフ可）。動画の道路経路：動画作成時、道路をたどるため経路区間の座標が公開ルート検索サーバー（router.project-osrm.org、routing.openstreetmap.de）に送信されます（設定でオフ可）。いずれも開発者には送信されません。為替：ExchangeRate-API（通貨コードのみ）。広告：Google AdMob（広告ID、IPアドレス、端末情報を収集する場合があります）。広告IDは端末の Google 設定でリセット・削除できます。</p>
+  <h2>子ども</h2>
+  <p>このアプリは13歳未満の子どもを対象としていません。</p>
+  <h2>お問い合わせ</h2>
+  <p><a href="mailto:kimyoungne@gmail.com">kimyoungne@gmail.com</a></p>
+  </section>
+
+  <hr>
+
+  <section lang="zh">
+  <div class="mark">VOYAGE</div>
+  <h1>隐私政策</h1>
+  <p class="muted">生效日期：2026年11月11日 · 应用：Voyage (com.youngne.travellog)</p>
+  <h2>概要</h2>
+  <p>Voyage 没有服务器。您的行程记录、照片、视频、支出和位置<b>仅保存在您的手机上</b>，不会发送给开发者（唯一例外是下文“第三方”中的坐标查询，可在设置中关闭）。无需账号或登录。</p>
+  <h2>仅保存在设备上</h2>
+  <p>行程记录（地点、日期、备注、金额、评分、同行人姓名）、含拍摄时间和位置信息的照片和视频、您添加的位置、仅在开启“自动路线记录”时于后台记录的移动路线（会显示常驻通知）、小票照片及识别文字。删除应用即删除这些数据。备份文件只有在您自己创建并分享时才会离开手机。</p>
+  <h2>在设备上处理</h2>
+  <p>小票/菜单文字识别、翻译和语言识别使用设备上的 Google ML Kit；语言包首次会从 Google 下载。行程视频也在设备上生成。</p>
+  <h2>第三方</h2>
+  <p>地图图块：OpenFreeMap（地图范围及 IP 地址等常规连接信息）。地点名称：为记录添加位置时，坐标会发送到 OpenStreetMap Nominatim 以查询地点名称（可在设置中关闭）。视频中的道路路线：生成视频时，路线分段坐标会发送到公共路线服务器（router.project-osrm.org、routing.openstreetmap.de）以沿道路绘制（可在设置中关闭）。以上均不会发送给开发者。汇率：ExchangeRate-API（仅货币代码）。广告：Google AdMob，可能收集广告 ID、IP 地址和设备信息。您可在手机的 Google 设置中重置或删除广告 ID。</p>
+  <h2>儿童</h2>
+  <p>本应用不面向 13 岁以下儿童。</p>
+  <h2>联系方式</h2>
+  <p><a href="mailto:kimyoungne@gmail.com">kimyoungne@gmail.com</a></p>
+  </section>
+
+  <hr>
+
+  <section lang="zh-TW">
+  <div class="mark">VOYAGE</div>
+  <h1>隱私權政策</h1>
+  <p class="muted">生效日期：2026年11月11日 · 應用程式：Voyage (com.youngne.travellog)</p>
+  <h2>概要</h2>
+  <p>Voyage 沒有伺服器。您的行程記錄、照片、影片、支出和位置<b>僅儲存在您的手機上</b>，不會傳送給開發者（唯一例外是下方「第三方」中的座標查詢，可在設定中關閉）。無需帳號或登入。</p>
+  <h2>僅儲存在裝置上</h2>
+  <p>行程記錄（地點、日期、備註、金額、評分、同行者姓名）、含拍攝時間與位置資訊的照片和影片、您新增的位置、僅在開啟「自動路線記錄」時於背景記錄的移動路線（會顯示常駐通知）、收據照片及辨識文字。刪除應用程式即刪除這些資料。備份檔案只有在您自行建立並分享時才會離開手機。</p>
+  <h2>在裝置上處理</h2>
+  <p>收據／菜單文字辨識、翻譯和語言辨識使用裝置上的 Google ML Kit；語言包首次會從 Google 下載。行程影片也在裝置上產生。</p>
+  <h2>第三方</h2>
+  <p>地圖圖磚：OpenFreeMap（地圖範圍及 IP 位址等一般連線資訊）。地點名稱：為記錄加入位置時，座標會傳送到 OpenStreetMap Nominatim 以查詢地點名稱（可在設定中關閉）。影片中的道路路線：產生影片時，路線分段座標會傳送到公開路線伺服器（router.project-osrm.org、routing.openstreetmap.de）以沿道路繪製（可在設定中關閉）。以上皆不會傳送給開發者。匯率：ExchangeRate-API（僅貨幣代碼）。廣告：Google AdMob，可能蒐集廣告 ID、IP 位址和裝置資訊。您可在手機的 Google 設定中重設或刪除廣告 ID。</p>
+  <h2>兒童</h2>
+  <p>本應用程式不以 13 歲以下兒童為對象。</p>
+  <h2>聯絡方式</h2>
+  <p><a href="mailto:kimyoungne@gmail.com">kimyoungne@gmail.com</a></p>
+  </section>
+
+  <hr>
+
+  <section lang="es">
+  <div class="mark">VOYAGE</div>
+  <h1>Política de privacidad</h1>
+  <p class="muted">Vigente desde: 11 de noviembre de 2026 · App: Voyage (com.youngne.travellog)</p>
+  <h2>Resumen</h2>
+  <p>Voyage no tiene servidor. Tus viajes, fotos, vídeos, gastos y ubicaciones se guardan <b>solo en tu teléfono</b> y nunca se envían al desarrollador (la única excepción son las consultas de coordenadas descritas en «Terceros», que puedes desactivar en Ajustes). No hay cuenta ni inicio de sesión.</p>
+  <h2>Guardado solo en tu dispositivo</h2>
+  <p>Registros del viaje (lugares, fechas, notas, importes, valoraciones, nombres de acompañantes), fotos y vídeos con su fecha y ubicación, ubicaciones que añades y —solo mientras activas el registro automático de ruta— tu recorrido en segundo plano con una notificación permanente, fotos de recibos y texto reconocido. Al borrar la app se borran estos datos. Las copias de seguridad solo salen del teléfono cuando tú las creas y compartes.</p>
+  <h2>Procesado en el dispositivo</h2>
+  <p>El reconocimiento de texto de recibos/menús, la traducción y la identificación de idioma usan Google ML Kit en tu dispositivo; los paquetes de idioma se descargan una vez de Google. Los vídeos del viaje se generan en tu dispositivo.</p>
+  <h2>Terceros</h2>
+  <p>Mapas: OpenFreeMap (zona del mapa y datos de conexión habituales como la IP). Nombres de lugares: al añadir una ubicación a un registro, sus coordenadas se envían a OpenStreetMap Nominatim para buscar el nombre (desactivable en Ajustes). Rutas por carretera en los vídeos: al crear un vídeo, las coordenadas de los tramos se envían a servidores públicos de rutas (router.project-osrm.org, routing.openstreetmap.de) para seguir las carreteras (desactivable en Ajustes). Nada de esto se envía al desarrollador. Tipos de cambio: ExchangeRate-API (solo códigos de moneda). Anuncios: Google AdMob, que puede recoger el ID de publicidad, la IP y datos del dispositivo. Puedes restablecer o borrar tu ID de publicidad en los ajustes de Google del teléfono.</p>
+  <h2>Menores</h2>
+  <p>Esta app no está dirigida a menores de 13 años.</p>
+  <h2>Contacto</h2>
+  <p><a href="mailto:kimyoungne@gmail.com">kimyoungne@gmail.com</a></p>
+  </section>
+
+  <hr>
+
+  <section lang="fr">
+  <div class="mark">VOYAGE</div>
+  <h1>Politique de confidentialité</h1>
+  <p class="muted">En vigueur : 11 novembre 2026 · Appli : Voyage (com.youngne.travellog)</p>
+  <h2>Résumé</h2>
+  <p>Voyage n’a pas de serveur. Vos voyages, photos, vidéos, dépenses et positions sont stockés <b>uniquement sur votre téléphone</b> et ne sont jamais envoyés au développeur (seules exceptions : les recherches de coordonnées décrites sous « Tiers », désactivables dans les Réglages). Aucun compte ni connexion.</p>
+  <h2>Stocké uniquement sur votre appareil</h2>
+  <p>Notes de voyage (lieux, dates, notes, montants, évaluations, noms des compagnons), photos et vidéos avec date et position de prise de vue, positions ajoutées et — uniquement si vous activez le suivi automatique du trajet — votre itinéraire enregistré en arrière-plan avec une notification permanente, photos de reçus et texte reconnu. Supprimer l’appli supprime ces données. Les sauvegardes ne quittent le téléphone que si vous les créez et les partagez vous-même.</p>
+  <h2>Traité sur l’appareil</h2>
+  <p>La reconnaissance de texte (reçus/menus), la traduction et l’identification de la langue utilisent Google ML Kit sur votre appareil ; les packs de langue sont téléchargés une fois depuis Google. Les vidéos de voyage sont générées sur votre appareil.</p>
+  <h2>Tiers</h2>
+  <p>Cartes : OpenFreeMap (zone affichée et données de connexion usuelles comme l’adresse IP). Noms de lieux : lorsque vous ajoutez une position à une note, ses coordonnées sont envoyées à OpenStreetMap Nominatim pour trouver le nom (désactivable dans les Réglages). Routes dans les vidéos : à la création d’une vidéo, les coordonnées des tronçons sont envoyées à des serveurs d’itinéraires publics (router.project-osrm.org, routing.openstreetmap.de) pour suivre les routes (désactivable dans les Réglages). Rien n’est envoyé au développeur. Taux de change : ExchangeRate-API (codes de devise uniquement). Publicité : Google AdMob, qui peut collecter l’identifiant publicitaire, l’adresse IP et des informations sur l’appareil. Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans les réglages Google du téléphone.</p>
+  <h2>Enfants</h2>
+  <p>Cette appli ne s’adresse pas aux enfants de moins de 13 ans.</p>
+  <h2>Contact</h2>
+  <p><a href="mailto:kimyoungne@gmail.com">kimyoungne@gmail.com</a></p>
+  </section>
+
+  <hr>
+
+  <section lang="de">
+  <div class="mark">VOYAGE</div>
+  <h1>Datenschutzerklärung</h1>
+  <p class="muted">Gültig ab: 11. November 2026 · App: Voyage (com.youngne.travellog)</p>
+  <h2>Zusammenfassung</h2>
+  <p>Voyage hat keinen Server. Ihre Reisen, Fotos, Videos, Ausgaben und Standorte werden <b>nur auf Ihrem Telefon</b> gespeichert und nie an den Entwickler gesendet (einzige Ausnahme: die unter „Drittanbieter“ beschriebenen Koordinatenabfragen, die Sie in den Einstellungen abschalten können). Es gibt kein Konto und keine Anmeldung.</p>
+  <h2>Nur auf Ihrem Gerät gespeichert</h2>
+  <p>Reiseeinträge (Orte, Daten, Notizen, Beträge, Bewertungen, Namen der Mitreisenden), Fotos und Videos samt Aufnahmezeit und Standort, von Ihnen hinzugefügte Standorte und — nur bei aktivierter automatischer Routenaufzeichnung — Ihre im Hintergrund aufgezeichnete Route mit dauerhafter Benachrichtigung, Belegfotos und erkannter Text. Beim Löschen der App werden diese Daten gelöscht. Backup-Dateien verlassen das Telefon nur, wenn Sie sie selbst erstellen und teilen.</p>
+  <h2>Auf dem Gerät verarbeitet</h2>
+  <p>Texterkennung (Belege/Speisekarten), Übersetzung und Spracherkennung nutzen Google ML Kit auf Ihrem Gerät; Sprachpakete werden einmalig von Google geladen. Reisevideos werden auf Ihrem Gerät erstellt.</p>
+  <h2>Drittanbieter</h2>
+  <p>Kartenkacheln: OpenFreeMap (Kartenausschnitt und übliche Verbindungsdaten wie die IP-Adresse). Ortsnamen: Wenn Sie einem Eintrag einen Standort hinzufügen, werden dessen Koordinaten an OpenStreetMap Nominatim gesendet, um den Ortsnamen zu finden (in den Einstellungen abschaltbar). Straßenrouten in Videos: Beim Erstellen eines Videos werden die Koordinaten der Routenabschnitte an öffentliche Routing-Server (router.project-osrm.org, routing.openstreetmap.de) gesendet, um Straßen zu folgen (in den Einstellungen abschaltbar). Beides geht nicht an den Entwickler. Wechselkurse: ExchangeRate-API (nur Währungscodes). Werbung: Google AdMob, das Werbe-ID, IP-Adresse und Geräteinformationen erfassen kann. Die Werbe-ID können Sie in den Google-Einstellungen Ihres Telefons zurücksetzen oder löschen.</p>
+  <h2>Kinder</h2>
+  <p>Diese App richtet sich nicht an Kinder unter 13 Jahren.</p>
+  <h2>Kontakt</h2>
+  <p><a href="mailto:kimyoungne@gmail.com">kimyoungne@gmail.com</a></p>
+  </section>
+
+  <hr>
+
+  <section lang="vi">
+  <div class="mark">VOYAGE</div>
+  <h1>Chính sách quyền riêng tư</h1>
+  <p class="muted">Có hiệu lực: 11/11/2026 · Ứng dụng: Voyage (com.youngne.travellog)</p>
+  <h2>Tóm tắt</h2>
+  <p>Voyage không có máy chủ. Chuyến đi, ảnh, video, chi tiêu và vị trí của bạn được lưu <b>chỉ trên điện thoại</b> và không bao giờ gửi cho nhà phát triển (ngoại lệ duy nhất là việc tra cứu tọa độ nêu ở mục “Bên thứ ba”, có thể tắt trong Cài đặt). Không có tài khoản hay đăng nhập.</p>
+  <h2>Chỉ lưu trên thiết bị</h2>
+  <p>Bản ghi chuyến đi (địa điểm, ngày, ghi chú, số tiền, đánh giá, tên người đi cùng), ảnh và video kèm thời gian và vị trí chụp, vị trí bạn thêm và — chỉ khi bạn bật ghi lộ trình tự động — lộ trình ghi ở chế độ nền với thông báo thường trực, ảnh hóa đơn và văn bản nhận dạng. Xóa ứng dụng sẽ xóa dữ liệu này. Tệp sao lưu chỉ rời điện thoại khi chính bạn tạo và chia sẻ.</p>
+  <h2>Xử lý trên thiết bị</h2>
+  <p>Nhận dạng văn bản (hóa đơn/thực đơn), dịch và nhận diện ngôn ngữ dùng Google ML Kit trên thiết bị; gói ngôn ngữ được tải một lần từ Google. Video chuyến đi được tạo ngay trên thiết bị.</p>
+  <h2>Bên thứ ba</h2>
+  <p>Bản đồ: OpenFreeMap (vùng bản đồ và dữ liệu kết nối thông thường như địa chỉ IP). Tên địa điểm: khi bạn thêm vị trí vào bản ghi, tọa độ được gửi tới OpenStreetMap Nominatim để tra tên (có thể tắt trong Cài đặt). Đường đi trong video: khi tạo video, tọa độ các đoạn đường được gửi tới máy chủ chỉ đường công khai (router.project-osrm.org, routing.openstreetmap.de) để đi theo đường (có thể tắt trong Cài đặt). Cả hai đều không gửi cho nhà phát triển. Tỷ giá: ExchangeRate-API (chỉ mã tiền tệ). Quảng cáo: Google AdMob, có thể thu thập ID quảng cáo, địa chỉ IP và thông tin thiết bị. Bạn có thể đặt lại hoặc xóa ID quảng cáo trong cài đặt Google của điện thoại.</p>
+  <h2>Trẻ em</h2>
+  <p>Ứng dụng này không dành cho trẻ em dưới 13 tuổi.</p>
+  <h2>Liên hệ</h2>
+  <p><a href="mailto:kimyoungne@gmail.com">kimyoungne@gmail.com</a></p>
+  </section>
+
+  <hr>
+
+  <section lang="th">
+  <div class="mark">VOYAGE</div>
+  <h1>นโยบายความเป็นส่วนตัว</h1>
+  <p class="muted">มีผลตั้งแต่: 11 พฤศจิกายน 2026 · แอป: Voyage (com.youngne.travellog)</p>
+  <h2>สรุป</h2>
+  <p>Voyage ไม่มีเซิร์ฟเวอร์ ข้อมูลทริป รูปภาพ วิดีโอ ค่าใช้จ่าย และตำแหน่งของคุณจัดเก็บ<b>เฉพาะในโทรศัพท์ของคุณ</b>และไม่ถูกส่งให้ผู้พัฒนา (ข้อยกเว้นเดียวคือการค้นหาจากพิกัดตามที่ระบุในหัวข้อ “บุคคลที่สาม” ซึ่งปิดได้ในการตั้งค่า) ไม่มีบัญชีหรือการเข้าสู่ระบบ</p>
+  <h2>จัดเก็บเฉพาะในอุปกรณ์</h2>
+  <p>บันทึกทริป (สถานที่ วันที่ โน้ต จำนวนเงิน คะแนน ชื่อผู้ร่วมทริป) รูปภาพและวิดีโอพร้อมเวลาและตำแหน่งที่ถ่าย ตำแหน่งที่คุณเพิ่ม และ — เฉพาะเมื่อคุณเปิดการบันทึกเส้นทางอัตโนมัติ — เส้นทางที่บันทึกในเบื้องหลังพร้อมการแจ้งเตือนถาวร รูปใบเสร็จและข้อความที่จดจำได้ การลบแอปจะลบข้อมูลเหล่านี้ ไฟล์สำรองจะออกจากโทรศัพท์ก็ต่อเมื่อคุณสร้างและแชร์เอง</p>
+  <h2>ประมวลผลในอุปกรณ์</h2>
+  <p>การจดจำข้อความ (ใบเสร็จ/เมนู) การแปล และการระบุภาษาใช้ Google ML Kit ในอุปกรณ์ แพ็กภาษาดาวน์โหลดจาก Google ครั้งเดียว วิดีโอทริปสร้างในอุปกรณ์ของคุณ</p>
+  <h2>บุคคลที่สาม</h2>
+  <p>ไทล์แผนที่: OpenFreeMap (พื้นที่แผนที่และข้อมูลการเชื่อมต่อทั่วไป เช่น IP) ชื่อสถานที่: เมื่อคุณเพิ่มตำแหน่งให้บันทึก พิกัดจะถูกส่งไปที่ OpenStreetMap Nominatim เพื่อค้นหาชื่อ (ปิดได้ในการตั้งค่า) เส้นทางถนนในวิดีโอ: เมื่อสร้างวิดีโอ พิกัดของช่วงเส้นทางจะถูกส่งไปยังเซิร์ฟเวอร์เส้นทางสาธารณะ (router.project-osrm.org, routing.openstreetmap.de) เพื่อวาดตามถนน (ปิดได้ในการตั้งค่า) ทั้งสองอย่างไม่ถูกส่งให้ผู้พัฒนา อัตราแลกเปลี่ยน: ExchangeRate-API (เฉพาะรหัสสกุลเงิน) โฆษณา: Google AdMob ซึ่งอาจเก็บ ID โฆษณา ที่อยู่ IP และข้อมูลอุปกรณ์ คุณรีเซ็ตหรือลบ ID โฆษณาได้ในการตั้งค่า Google ของโทรศัพท์</p>
+  <h2>เด็ก</h2>
+  <p>แอปนี้ไม่ได้มุ่งเป้าไปที่เด็กอายุต่ำกว่า 13 ปี</p>
+  <h2>ติดต่อ</h2>
+  <p><a href="mailto:kimyoungne@gmail.com">kimyoungne@gmail.com</a></p>
+  </section>
 </main>
 </body>
 </html>
