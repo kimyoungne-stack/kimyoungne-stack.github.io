@@ -59,6 +59,14 @@ window.APPS = [
     tags: ["솅겐 90/180", "체류 일수", "무비자 조회"]
   },
   {
+    id: "world-heroes", cat: "game", status: "live", play: "kr.younglae.mythdefense",
+    icon: "icons/world-heroes.png",
+    name: ["세계 의인 수호대", "World Heroes Guardians"],
+    short: ["역사 속 의인들이 외계인 침공을 막는 라인 디펜스", "History’s heroes hold the line against an alien invasion"],
+    desc: ["세계 12개국 역사 속 의인들이 외계인 침공을 막아 내는 귀여운 라인 디펜스 게임입니다.\n· 5줄 라인 디펜스: 기운 방울을 모아 의인을 배치하고 외계인을 막아요\n· 12개국 의인 120명: 의인마다 역할·속성·필살기가 다르고, 한 판에 최대 12명까지 데려갈 수 있어요\n· 한 판에 한 번만 출전하고, 쓰러지면 ‘부활 물약’이 있어야 돌아오니 신중하게 고르세요\n· 세계지도를 따라가는 26장 260판, 외계인 77종, 판마다 다른 규칙\n· 레벨업·각성·진화, 장비 25종, 출석 보상\n광고와 인앱 구매가 있으며, 골드로 여는 상자의 확률은 게임 안에 표시됩니다.", "A cute line-defense game in which heroes from the history of 12 countries fight off an alien invasion.\n· Five-lane defense: collect energy bubbles to deploy heroes and stop the aliens\n· 120 heroes from 12 nations, each with a role, attribute and special skill; take up to 12 into a match\n· Each hero fights once per match and needs a Resurrection Potion to return, so choose carefully\n· 26 chapters and 260 stages across a world map, 77 kinds of aliens and different rules every stage\n· Level up, awaken and evolve heroes, 25 kinds of gear and attendance rewards\nContains ads and in-app purchases; odds for gold chests are shown in the game."],
+    tags: ["라인 디펜스", "역사 속 의인", "세계 12개국"]
+  },
+  {
     id: "world-conquest", cat: "game", status: "soon", play: "",
     mono: "WC",
     name: ["월드 컨퀘스트", "World Conquest"],
