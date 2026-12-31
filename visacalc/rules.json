@@ -1,8 +1,85 @@
 {
   "schema": 1,
-  "revision": 20261229,
+  "revision": 20261231,
   "asOf": "2026-12",
-  "rules": {},
+  "rules": {
+    "KZ": {
+      "KR": {
+        "type": "VISA_FREE",
+        "days": 30,
+        "permit": "QazETA (from 2027-07-01)",
+        "note": "kz_eta"
+      }
+    },
+    "GB": {
+      "JO": {
+        "type": "VISA_REQUIRED",
+        "days": 180,
+        "permit": "Standard Visitor visa"
+      }
+    }
+  },
   "rolling": {},
-  "texts": {}
+  "texts": {
+    "ko": {
+      "note_kz_eta": "180일 중 최대 90일. 2027년 7월 1일부터 무료 전자여행허가(QazETA)가 필수입니다. 도착 72시간 전까지 신청하세요."
+    },
+    "en": {
+      "note_kz_eta": "Max 90 days within 180 days. From 1 July 2027 a free QazETA travel authorisation is mandatory; apply at least 72 hours before arrival."
+    },
+    "ja": {
+      "note_kz_eta": "180日間で最大90日。2027年7月1日から無料の電子渡航認証(QazETA)が必須です。到着の72時間前までに申請してください。"
+    },
+    "zh-CN": {
+      "note_kz_eta": "180天内最多停留90天。自2027年7月1日起必须办理免费的电子旅行许可(QazETA)，请在抵达前至少72小时申请。"
+    },
+    "zh-TW": {
+      "note_kz_eta": "180天內最多停留90天。自2027年7月1日起必須辦理免費的電子旅行許可(QazETA)，請在抵達前至少72小時申請。"
+    },
+    "es": {
+      "note_kz_eta": "Máximo 90 días en un periodo de 180. Desde el 1 de julio de 2027 es obligatoria la autorización gratuita QazETA; solicítela al menos 72 horas antes de llegar."
+    },
+    "fr": {
+      "note_kz_eta": "90 jours maximum sur 180. À partir du 1er juillet 2027, l'autorisation gratuite QazETA est obligatoire ; demandez-la au moins 72 heures avant l'arrivée."
+    },
+    "de": {
+      "note_kz_eta": "Höchstens 90 Tage innerhalb von 180 Tagen. Ab dem 1. Juli 2027 ist die kostenlose Reisegenehmigung QazETA Pflicht; mindestens 72 Stunden vor Ankunft beantragen."
+    },
+    "pt": {
+      "note_kz_eta": "Máximo de 90 dias em 180. A partir de 1 de julho de 2027, a autorização gratuita QazETA é obrigatória; solicite pelo menos 72 horas antes da chegada."
+    },
+    "ru": {
+      "note_kz_eta": "Не более 90 дней в течение 180 дней. С 1 июля 2027 г. обязательно бесплатное разрешение QazETA; подайте заявку не позднее чем за 72 часа до прибытия."
+    },
+    "it": {
+      "note_kz_eta": "Massimo 90 giorni su 180. Dal 1º luglio 2027 è obbligatoria l'autorizzazione gratuita QazETA; richiedila almeno 72 ore prima dell'arrivo."
+    },
+    "tr": {
+      "note_kz_eta": "180 gün içinde en fazla 90 gün. 1 Temmuz 2027'den itibaren ücretsiz QazETA seyahat izni zorunludur; varıştan en az 72 saat önce başvurun."
+    },
+    "vi": {
+      "note_kz_eta": "Tối đa 90 ngày trong 180 ngày. Từ ngày 1/7/2027 bắt buộc có giấy phép QazETA miễn phí; nộp đơn ít nhất 72 giờ trước khi đến."
+    },
+    "th": {
+      "note_kz_eta": "พำนักได้สูงสุด 90 วันในรอบ 180 วัน ตั้งแต่วันที่ 1 กรกฎาคม 2027 ต้องมีใบอนุญาตเดินทาง QazETA (ฟรี) โดยยื่นอย่างน้อย 72 ชั่วโมงก่อนถึง"
+    },
+    "id": {
+      "note_kz_eta": "Maksimal 90 hari dalam 180 hari. Mulai 1 Juli 2027, otorisasi perjalanan QazETA (gratis) wajib; ajukan paling lambat 72 jam sebelum kedatangan."
+    },
+    "ms": {
+      "note_kz_eta": "Maksimum 90 hari dalam tempoh 180 hari. Mulai 1 Julai 2027, kebenaran perjalanan QazETA (percuma) adalah wajib; mohon sekurang-kurangnya 72 jam sebelum tiba."
+    },
+    "hi": {
+      "note_kz_eta": "180 दिनों में अधिकतम 90 दिन। 1 जुलाई 2027 से निःशुल्क QazETA यात्रा अनुमति अनिवार्य है; आगमन से कम से कम 72 घंटे पहले आवेदन करें।"
+    },
+    "ar": {
+      "note_kz_eta": "90 يومًا كحد أقصى خلال 180 يومًا. اعتبارًا من 1 يوليو 2027 يصبح تصريح السفر المجاني QazETA إلزاميًا؛ قدّم الطلب قبل الوصول بـ72 ساعة على الأقل."
+    },
+    "pl": {
+      "note_kz_eta": "Maksymalnie 90 dni w ciągu 180 dni. Od 1 lipca 2027 r. obowiązkowe jest bezpłatne zezwolenie QazETA; złóż wniosek co najmniej 72 godziny przed przyjazdem."
+    },
+    "uk": {
+      "note_kz_eta": "Не більше 90 днів протягом 180 днів. З 1 липня 2027 р. обов'язковий безкоштовний дозвіл QazETA; подайте заявку щонайменше за 72 години до прибуття."
+    }
+  }
 }
